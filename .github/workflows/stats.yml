@@ -20,12 +20,21 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate GitHub stats card
+      - name: Generate GitHub stats card (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&hide=prs&count_private=true&icon_color=006633&title_color=0066CC&bg_color=FFFFFF&show_icons=true&theme=light
-          path: profile/stats.svg
+          path: profile/stats-light.svg
+          token: ${{ secrets.STATS_PAT || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate GitHub stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&hide=prs&count_private=true&show_icons=true&theme=github_dark&border_color=30363D
+          path: profile/stats-dark.svg
           token: ${{ secrets.STATS_PAT || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 

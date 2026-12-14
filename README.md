@@ -27,18 +27,22 @@ Feel free to reach out to me with any questions or for a chat!
 
 ## 🛠 Main Tech Stack
 <p align="center">
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code> 
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"></code>
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/scala-lang/scala-lang-ar21.svg"></code> 
-<br/>
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-ar21.svg"></code>  
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-ar21.svg"></code> 
-<code><img width="15%" src="https://www.vectorlogo.zone/logos/pytorch/pytorch-ar21.svg"></code> 
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="Scala" src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white" />
+  <br/>
+  <img alt="Apache Spark" src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img alt="Apache Hadoop" src="https://img.shields.io/badge/Apache%20Hadoop-0086D4?style=for-the-badge&logo=apachehadoop&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 </p>
 
 ## 💻 Open Source Work Stats & Repos
 <p align="center">
-<img title="My status" width="420" src="./profile/stats.svg"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg">
+    <img title="My status" width="420" src="./profile/stats-light.svg">
+  </picture>
 </p>
 
 - [「HeFlwr」- A Federated Learning Framework for Heterogeneous Devices](https://github.com/QVQZZZ/HeFlwr)  
