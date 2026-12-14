@@ -1,4 +1,4 @@
-# 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! <img src="https://github.com/QVQZZZ/QVQZZZ/blob/main/pictures/Hi.gif" width="40px"> 
+# 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! <img src="./pictures/Hi.gif" width="40px">
 
 [<img src="https://img.shields.io/github/followers/QVQZZZ?label=follow&style=social" height="22" title="Follow me" />](https://github.com/QVQZZZ) 
 
@@ -9,14 +9,14 @@
 
 Welcome to my GitHub page!
 
-I'm Zhu Yaolin, currently pursuing a Master's degree in Computer Science.
+I'm Zhu Yaolin, currently working as an Algorithm Engineer in Computational Advertising.
 
-Feel free to reach out to me with any questions or for a chat! 
+Feel free to reach out to me with any questions or for a chat!
 
 ## 👩‍💻 I'm Working on
-- Currently pursuing a master's degree in *Computer Science*.  
-<img align= "right" width= "250" src= "https://pa1.narvii.com/6580/8098c6e9207376889eeb0532d9f5a0723c4d73f5_hq.gif"/>       
-- Focusing on *Federated Learning* and *Edge Computing*.   
+- Currently working as an Algorithm Engineer in *Computational Advertising*.
+<img align="right" width="250" src="./pictures/Pusheen.gif"/>
+- Previously researched *Federated Learning* and *Edge Computing*.
 
 - Interested in *LLMs* and *Recommender Systems*!  
 
@@ -35,11 +35,11 @@ Feel free to reach out to me with any questions or for a chat! 
 
 ## 💻 Open Source Work Stats & Repos
 <p align="center">
-<img title="My status" heigth="320" width="420" src="https://github-readme-stats.vercel.app/api?username=QVQZZZ&hide=prs&count_private=true&icon_color=006633&title_color=0066CC&bg_color=FFFFFF&show_icons=true&theme=light"/>  
+<img title="My status" width="420" src="./profile/stats.svg"/>
 </p>
 
 - [「HeFlwr」- A Federated Learning Framework for Heterogeneous Devices](https://github.com/QVQZZZ/HeFlwr)  
 
 - [「NopaPy」- An open-source and user-friendly nonparametric statistics Python library](https://github.com/QVQZZZ/NopaPy)
 
-# 𝐆𝐨𝐨𝐝𝐛𝐲𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! <img src="https://github.com/QVQZZZ/QVQZZZ/blob/main/pictures/Hi.gif" width="40px">
+# 𝐆𝐨𝐨𝐝𝐛𝐲𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! <img src="./pictures/Hi.gif" width="40px">
