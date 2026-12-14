@@ -14,13 +14,16 @@ I'm Zhu Yaolin, currently working as an Algorithm Engineer in Computational Adve
 Feel free to reach out to me with any questions or for a chat!
 
 ## 👩‍💻 I'm Working on
-- Currently working as an Algorithm Engineer in *Computational Advertising*.
+
 <img align="right" width="250" src="./pictures/Pusheen.gif"/>
+
+- Currently working as an Algorithm Engineer in *Computational Advertising*.
+
 - Previously researched *Federated Learning* and *Edge Computing*.
 
-- Interested in *LLMs* and *Recommender Systems*!  
+- Interested in *LLMs* and *Recommender Systems*!
 
-- Aspiring to learn *HPC* and *Flink*. 
+- Aspiring to learn *HPC* and *Flink*.
 
 ## 🛠 Main Tech Stack
 <p align="center">
